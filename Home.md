@@ -7,6 +7,6 @@ The purpose of this project is to retrieve vital parameters from a patient that 
 Due to this reason we have implemented this system that is composed of this main parts:
 
 * [The control unit]()
-* [The sensors]()
+* [The sensors](https://github.com/ste93/H2-HealthHelp/wiki/sensors)
 * [The data centre]()
 * [The databases]()
